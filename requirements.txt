@@ -1,0 +1,9 @@
+# Suggested dependencies; original submission did not include a lockfile.
+torch
+transformers>=4.56,<5
+peft
+accelerate
+numpy
+scikit-learn
+faiss-cpu
+# Optional: install a CUDA-compatible vllm separately for Q3.
